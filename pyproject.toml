@@ -1,0 +1,6 @@
+[project]
+name="puppy-stock"
+version="1.0.0"
+description="小狗股票分析：自选股、CSV 行情、技术指标、均线交叉回测与报告导出（只分析不承诺收益）"
+requires-python=">=3.9"
+dependencies=[]
